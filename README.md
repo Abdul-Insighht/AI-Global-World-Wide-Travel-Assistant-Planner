@@ -1,5 +1,10 @@
 # AI Global Travel Assistant & Itinerary Planner
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Plotly%20%2B%20Gemini-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+
 Interactive AI travel planning web application built with **Streamlit**, **Google Gemini**, and **Plotly** that generates structured multi-day itineraries, destination insights, and interactive budget visualizations.
 
 ## Key Features
